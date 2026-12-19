@@ -24,6 +24,18 @@
             <a href="nosotros.html">Nosotros</a> |
             <a href="contacto.html">Contacto</a>
         </nav>
+
+    <div class="barra-superior">
+
+        <select id="opciones" onchange="irASeccion()">
+            <option value="">Más de Digitaliza</option>
+            <option value="servicios.html#web">Creación de páginas web</option>
+            <option value="servicios.html#diseno">Diseño y personalización web</option>
+            <option value="servicios.html#finanzas">Consejos financieros</option>
+        </select>
+
+    </div>
+
     </header>
 
     <hr>
@@ -47,9 +59,14 @@
 
         <h3>Información de contacto</h3>
 
-        <p>
-            📱 <strong>WhatsApp:</strong>
-            809-000-0000
+       <p>
+    📱     <strong>WhatsApp:</strong>
+            <a href="https://wa.me/18090000000"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="whatsapp">
+            809-000-0000 - Escríbenos aquí
+            </a>
         </p>
 
         <p>
@@ -89,6 +106,35 @@
 
     </section>
 
+    <section class="formulario">
+        <h2>Contáctanos</h2>
+        <p>Completa los siguientes campos y nos pondremos en contacto contigo.</p>
+
+    <form>
+        <label>Nombre completo:</label>
+        <input type="text" name="nombre" placeholder="Escribe tu nombre" required>
+
+        <label>Correo electrónico:</label>
+        <input type="email" name="correo" placeholder="ejemplo@correo.com">
+
+        <label>Teléfono:</label>
+        <input type="tel" name="telefono" placeholder="Tu número de teléfono" required>
+
+        <label>Servicio de interés:</label>
+        <select name="servicio" required>
+            <option value="">Selecciona una opción</option>
+            <option>Creación de páginas web</option>
+            <option>Diseño y personalización web</option>
+            <option>Consejos financieros</option>
+        </select>
+
+        <label>Mensaje:</label>
+        <textarea name="mensaje" placeholder="Escribe tu mensaje"></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+    </section>
+
     <hr>
 
     <!-- PIE DE PÁGINA -->
@@ -101,11 +147,13 @@
         </p>
 
         <p>
-            <a href="index.html">Ir al Inicio</a><br>
+            <a href="index.html" class="boton-inicio">↑ Ir al Inicio</a><br>
             © 2026 Digitaliza y Crece. Todos los derechos reservados.
         </p>
 
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>

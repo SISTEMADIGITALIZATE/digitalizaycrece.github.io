@@ -7,7 +7,7 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Digitaliza y Crece</title>
+    <title>Digitaliza y Crece </title>
 
     <link rel="stylesheet" href="estilos.css">
 </head>
@@ -16,14 +16,26 @@
 
     <!-- ENCABEZADO -->
     <header>
-        <h1>Digitaliza y Crece</h1>
+        <h1>Digitaliza y Crece - Este es mi Sitio Web interactivo</h1>
 
         <nav>
-            <a href="index.html">Inicio</a> |
-            <a href="servicios.html">Servicios</a> |
-            <a href="nosotros.html">Nosotros</a> |
+            <a href="index.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="nosotros.html">Nosotros</a>
             <a href="contacto.html">Contacto</a>
         </nav>
+
+        <div class="barra-superior">
+
+        <select id="opciones" onchange="irASeccion()">
+            <option value="">Más de Digitaliza</option>
+            <option value="servicios.html#web">Creación de páginas web</option>
+            <option value="servicios.html#diseno">Diseño y personalización web</option>
+            <option value="servicios.html#finanzas">Consejos financieros</option>
+        </select>
+
+        </div>
+    
     </header>
 
     <hr>
@@ -35,12 +47,31 @@
 
         <img src="inicio.jpg" alt="Digitaliza y Crece" width="500">
 
-        <p>
+        <p id="mensaje">
             Bienvenido a Digitaliza y Crece, un espacio creado para
             emprendedores y pequeños negocios que desean mejorar su
             presencia en Internet y aprender a manejar mejor sus
             recursos financieros.
         </p>
+
+<div class="botones-interactivos">
+
+    <button onclick="cambiarColor('blue')">
+        Azul
+    </button>
+
+    <button onclick="cambiarColor('green')">
+        Verde
+    </button>
+
+    <button onclick="cambiarColor('yellow')">
+        Amarillo
+    </button>
+
+    <button onclick="cambiarMensaje()">
+        Cambiar mensaje
+    </button>
+</div>
 
         <p>
             Ofrecemos servicios de creación y diseño de páginas web,
@@ -89,11 +120,13 @@
         </p>
 
         <p>
-            <a href="index.html">Ir al Inicio</a><br>
+            <a href="index.html" class="boton-inicio">↑ Ir al Inicio</a><br>
             © 2026 Digitaliza y Crece. Todos los derechos reservados.
         </p>
 
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>

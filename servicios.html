@@ -24,6 +24,18 @@
             <a href="nosotros.html">Nosotros</a> |
             <a href="contacto.html">Contacto</a>
         </nav>
+
+    <div class="barra-superior">
+
+        <select id="opciones" onchange="irASeccion()">
+            <option value="">Más de Digitaliza</option>
+            <option value="servicios.html#web">Creación de páginas web</option>
+            <option value="servicios.html#diseno">Diseño y personalización web</option>
+            <option value="servicios.html#finanzas">Consejos financieros</option>
+        </select>
+
+    </div>
+
     </header>
 
     <hr>
@@ -42,7 +54,7 @@
         </p>
 
         <!-- SERVICIO 1 -->
-        <article>
+        <article id="web">
 
             <h3>🌐 1. Creación de páginas web</h3>
 
@@ -66,7 +78,7 @@
         </article>
 
         <!-- SERVICIO 2 -->
-        <article>
+        <article id="diseno">
 
             <h3>💻 2. Diseño y personalización web</h3>
 
@@ -90,7 +102,7 @@
         </article>
 
         <!-- SERVICIO 3 -->
-        <article>
+       <article id="finanzas">
 
             <h3>💰 3. Tips de finanza y Consejos Financieros</h3>
 
@@ -141,11 +153,13 @@
         </p>
 
         <p>
-            <a href="index.html">Ir al Inicio</a><br>
+           <a href="index.html" class="boton-inicio">↑ Ir al Inicio</a><br>
             © 2026 Digitaliza y Crece. Todos los derechos reservados.
         </p>
 
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
